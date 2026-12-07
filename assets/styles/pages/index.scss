@@ -1,0 +1,17 @@
+@use "../base/breakpoints" as *;
+
+// General page styles
+
+body {
+  div.site {
+    > div {
+      padding: var(--padding-section);
+    }
+  }
+
+  .main-blocks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+  }
+}

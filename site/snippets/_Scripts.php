@@ -1,0 +1,1 @@
+<?= js('dist/assets/js/main.bundle.js?v=0.0', ['defer' => true]) ?>

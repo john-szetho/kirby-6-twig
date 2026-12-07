@@ -1,0 +1,7 @@
+@use "../base/breakpoints" as *;
+
+header {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
