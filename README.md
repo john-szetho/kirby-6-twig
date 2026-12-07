@@ -1,4 +1,4 @@
-**kirby 4 janey :-)**
+**kirby 6 twig :-)**
 
 **dependencies**
 
