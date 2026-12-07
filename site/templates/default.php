@@ -1,13 +1,12 @@
-<?php
-$backUrl = $page->parent() ? $page->parent()->url() : $site->url();
-?>
 <?php snippet('_Head'); ?>
 
 <body>
   <div class="site">
-    <a href="<?= $backUrl ?>">← Back</a>
-    <?= $site->title() ?>
-    <?= $page->main_blocks()->toBlocks() ?>
+    <?php snippet('Header') ?>
+    <div class="main-blocks">
+      <?= $page->main_blocks()->toBlocks() ?>
+    </div>
   </div>
 </body>
+
 <?php snippet('_Scripts') ?>

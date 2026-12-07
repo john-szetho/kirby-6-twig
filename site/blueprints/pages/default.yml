@@ -19,7 +19,6 @@ tabs:
                   - text
                   - list
                   - image
-                  - gallery
                   - video
       sidebar:
         width: 1/3

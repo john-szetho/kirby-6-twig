@@ -1,5 +1,3 @@
-<?php snippet('_Head'); ?>
-
 <?php
 $textAlign = $block->text_align();
 $textSize = $block->text_size();

@@ -2,26 +2,22 @@
 
 :root {
   // Base
-  --base: 1.3vw;
-
-  @include desktop {
-    --base: 18px;
-  }
+  --base: 16px;
 
   @include mobile {
-    --base: 4vw;
+    --base: 3vw;
   }
 
   // Base font sizes
-  --font-size-sm: calc(var(--base) / 1.2);
-  --font-size-base: var(--base);
-  --font-size-md: calc(var(--base) * 2);
-  --font-size-lg: calc(var(--base) * 3);
+  --font-size-sm: calc(var(--base));
+  --font-size-base: calc(var(--base) * 2);
+  --font-size-md: calc(var(--base) * 4);
+  --font-size-lg: calc(var(--base) * 6);
 
-  --font-line-height-sm: 132%;
-  --font-line-height-base: 132%;
+  --font-line-height-sm: 124%;
+  --font-line-height-base: 124%;
   --font-line-height-md: 116%;
-  --font-line-height-lg: 124%;
+  --font-line-height-lg: 104%;
 
   --font-letter-spacing-base: -0.01em;
   --font-letter-spacing-wide: 0.06em;
@@ -34,9 +30,6 @@
   // Semantic tokens
   --colour-text: var(--palette-black);
   --colour-bg: var(--palette-white);
-  --colour-surface: var(--palette-white);
-  --colour-primary: var(--palette-black);
-  --colour-secondary: var(--palette-black);
   --colour-accent: var(--palette-red);
 
   // Spacing

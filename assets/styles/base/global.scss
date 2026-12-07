@@ -1,14 +1,10 @@
 html {
-  font-size: var(--font-size-base);
-  line-height: normal;
   scroll-behavior: smooth;
   box-sizing: border-box;
 }
 
 body {
-  font-size: var(--font-size-md);
-  line-height: var(--font-line-height-md);
-  letter-spacing: var(--font-letter-spacing-base);
+  padding: var(--space-base);
   background-color: var(--colour-bg);
   color: var(--colour-text);
 }
@@ -16,6 +12,10 @@ body {
 img {
   height: auto;
   width: 100%;
+}
+
+figure {
+  margin-top: var(--space-sm);
 }
 
 button {
@@ -29,13 +29,14 @@ button {
 a {
   transition: color var(--transition-fast);
 
-  &:hover {
+  &:hover,
+  &.active {
     text-decoration: underline;
   }
 }
 
 .logo {
-  fill: var(--colour-primary);
+  fill: var(--colour-text);
 }
 
 ::selection {

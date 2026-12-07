@@ -2,6 +2,18 @@
 
 header {
   display: flex;
-  flex-direction: row;
-  width: 100%;
+  flex-direction: column;
+  row-gap: var(--space-xs);
+
+  .site-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .back,
+  nav {
+    text-transform: lowercase;
+  }
 }
